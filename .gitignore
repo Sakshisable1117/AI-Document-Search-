@@ -1,0 +1,6 @@
+.env
+ai_document_search_sakshi/.env
+venv/
+__pycache__/
+*.py[cod]
+*.db
