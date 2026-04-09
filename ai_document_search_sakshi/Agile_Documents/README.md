@@ -1,0 +1,1 @@
+This folder contains Agile documents for AI Document Search project.
